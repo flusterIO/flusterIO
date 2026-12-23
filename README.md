@@ -14,8 +14,6 @@
   <a href="https://youtu.be/JzXKVj__TMw">Watch the demo</a>
   &nbsp;·&nbsp;
   <a href="https://flusterapp.com">Website</a>
-  &nbsp;·&nbsp;
-  <a href="https://discord.gg/FUA88wwqUM">Discord</a>
 </p>
 
 In early 2021, a sentence in a book of Einstein's lectures sent me down a path I haven't left since. I quit my job as a software engineer to follow it full time, and spent much of the next five years homeless while I worked on it. No note-taking app could keep up with the equations, citations and half-finished ideas, so I built one.
