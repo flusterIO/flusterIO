@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="fluster_banner.png" alt="Fluster: the ultimate note-taking app for students and academics" width="100%">
-</p>
+<p align="center"> <img src="fluster_banner.png" alt="Fluster: the ultimate note-taking app for students and academics" width="100%"> </p>
 
 <p align="center">
   <b>A research environment for Mac and iPad, built to write a paper about time.</b>
@@ -28,7 +26,7 @@ The papers are now public, and so is the app.
 
 <img src="images/paper_funnel.png" alt="A funnel-shaped surface showing how space is inclined around a mass" width="400" align="right">
 
-Special relativity treats time as a fourth dimension. The paper replaces it with a fourth axis of *space*, $y$, and treats motion as the fundamental rate of change. The Lorentz factor then comes from the slope of a path:
+Special relativity treats time as a fourth dimension. The paper replaces it with a fourth axis of _space_, $y$, and treats motion as the fundamental rate of change. The Lorentz factor then comes from the slope of a path:
 
 $$
 \gamma = \sqrt{1 + (\partial_x y)^2}, \qquad \partial_x y = \beta\gamma
@@ -39,7 +37,7 @@ $$
 - **Gravity uses the same geometry.** Space flows outward from every mass at the escape velocity, and the space around a non-rotating mass is inclined into $y$ as Flamm's paraboloid, the funnel shown here.
 - **The equivalence principle follows** from all matter co-expanding with that flow in the same way.
 
-It is a reformulation of relativity: it keeps the predictions of general relativity and changes the account of what time *is*. The paper also states where the construction stops working and what it hasn't established.
+It is a reformulation of relativity: it keeps the predictions of general relativity and changes the account of what time _is_. The paper also states where the construction stops working and what it hasn't established.
 
 <br clear="all">
 
@@ -49,12 +47,12 @@ It is a reformulation of relativity: it keeps the predictions of general relativ
 
 ### Read it
 
-| | |
-| :-- | :-- |
-| **Paper 1** | [Relativity without a Time Dimension: Absolute Time, Co-expansion along the Flow of Space, and a Positive-Definite Geometry of Gravitation](https://zenodo.org/records/24798002) |
-| **Paper 2** | [Time as a Measure of Motion: A Shared Now, Gravitational Waves, and Electric Charge as a Flow of Space](https://zenodo.org/records/24804406) |
-| **Check the math** | [`alpha-omega-gravity`](https://pypi.org/project/alpha-omega-gravity/), a symbolic Python package |
-| **Play with it** | [Paper Explorer](https://github.com/flusterIO/aog_explorer/releases), a Mac app that puts sliders on the ideas |
+|                    |                                                                                                                                                                                  |
+| :----------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Paper 1**        | [Relativity without a Time Dimension: Absolute Time, Co-expansion along the Flow of Space, and a Positive-Definite Geometry of Gravitation](https://zenodo.org/records/24798002) |
+| **Paper 2**        | [Time as a Measure of Motion: A Shared Now, Gravitational Waves, and Electric Charge as a Flow of Space](https://zenodo.org/records/24804406)                                    |
+| **Check the math** | [`alpha-omega-gravity`](https://pypi.org/project/alpha-omega-gravity/), a symbolic Python package                                                                                |
+| **Play with it**   | [Paper Explorer](https://github.com/flusterIO/aog_explorer/releases), a Mac app that puts sliders on the ideas                                                                   |
 
 Both papers are preprints. If you think the argument breaks somewhere, I'd like to hear where.
 
@@ -81,10 +79,7 @@ Fluster began as a place to keep my notes. **Version 1.2** is a place to do the 
 This is all it takes to differentiate a function inside a note:
 
 ```tsx
-<Logic render="both">
-let x = sym("x");
-(x ** 2 * sin(x)).diff(x)
-</Logic>
+<Logic render="both">let x = sym("x"); (x ** 2 * sin(x)).diff(x)</Logic>
 ```
 
 ### A native editor
