@@ -1,4 +1,6 @@
-<p align="center"> <img src="fluster_banner.png" alt="Fluster: the ultimate note-taking app for students and academics" width="100%"> </p>
+<p align="center"> 
+<img src="fluster_promo.png" alt="Fluster: the ultimate note-taking app for students and academics" width="100%">
+</p>
 
 <p align="center">
   <b>A research environment for Mac and iPad, built to write a paper about time.</b>
